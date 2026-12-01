@@ -50,6 +50,7 @@ adeptus_factorium/
 ├── LICENSE
 ├── README.md
 ├── docs/
+│   ├── ART_FACTORY_STAGNATION_REVIEW.md
 │   ├── FACTORY_BASED_SKILLS.md
 │   └── WORK_ART_FACTORY_HANDOFF.md
 └── skills/
