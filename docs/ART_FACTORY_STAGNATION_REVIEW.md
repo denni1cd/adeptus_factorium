@@ -70,4 +70,4 @@ Inquisition's execution boundary prohibits replaying the updated Art Factory wor
 
 ## Publication and rollback
 
-Candidate branch: `codex/art-factory-stagnation-20261130`, commit `eecbf43993ca1fbee681711ea5e35936608fd8b3`. PR #2 is open against `main`; the branch and proposed source are published, but the change is not merged. Base commit provides rollback; revert the reform commit if eventually merged. Operational effectiveness is unverified. Next action: run an authorized test that exercises the updated behavior with actual art evidence; merge only if that test passes.
+Candidate branch: `codex/art-factory-stagnation-20261130`; the skill change is commit `eecbf43993ca1fbee681711ea5e35936608fd8b3`. PR #2 is open against `main`; the branch and proposed source are published, but the change is not merged. Base commit provides rollback; revert the reform commit if eventually merged. Operational effectiveness is unverified. Next action: run an authorized test that exercises the updated behavior with actual art evidence; merge only if that test passes.
