@@ -1,74 +1,68 @@
-# ART_DIRECTION.md — developer-owned starter template
+# ART_DIRECTION.md — developer-owned direction and authorization
 
-This file belongs in the target game at .adeptus_factorium/art/ART_DIRECTION.md. Copy and adapt it; do not treat the example prompts as approved instructions. The developer owns this file. Art Investigator discovers what exists; Art Factory works toward the destination **the developer approves**.
+This file belongs in the target game at `.adeptus_factorium/art/ART_DIRECTION.md`. Art Investigator records current-state evidence; this file records the desired direction, scope, constraints, and decision rights. Existing art is a baseline unless explicitly named as a preservation anchor.
 
 ## Project and scope
 
 - Game / repository:
-- Art families in scope (e.g., character portraits, sprites, backgrounds, UI):
-- Explicitly out of scope:
-- Highest-priority areas:
+- Authorized operating mode: `Conservation` (default) or `Renaissance`
+- Approved scope for this mode:
+- Work explicitly out of scope:
+- Highest player-impact priorities:
 
-## Desired visual destination
+Renaissance Mode requires explicit developer authorization for its scope. Inside that scope, Art Factory may make routine visual and production choices without repeated approval. Do not infer a broad redesign from an unspecified direction.
 
-Describe the actual target appearance in plain language. Include relevant examples of palette, linework, texture, lighting, perspective, proportions, composition, atmosphere, UI readability, or animation style only when useful.
+## Desired visual direction
 
-- Overall desired appearance:
-- Important differences among asset families:
+Describe what the player should see and feel. Reference art communicates intent; it is an exact reproduction target only when marked as such.
+
+- Overall desired direction:
+- Important differences by scene or asset family:
+- Desired improvements to composition, lighting, materials, environment, readability, or effects:
 - Deliberate stylistic exceptions:
 
-If no direction is specified, leave it explicitly **unspecified**. Do not infer a global realism, polish, or redesign mandate.
+## References and preservation
 
-## Approved visual references
+| Scene / asset family | Reference(s) | Intent communicated | Exact reproduction? | Features to preserve |
+| --- | --- | --- | --- | --- |
+| (fill in) | (path or URL) | (fill in) | (yes/no) | (fill in) |
 
-Provide asset paths or references the developer has approved as anchors, by family. Generated work does not automatically become an authoritative reference.
+- Characters, silhouettes, lore, icon meanings, and visual identities that remain protected:
+- Assets, mechanics, or systems that must not change:
+- Scope where entire asset families may be replaced:
+- Changes that require a new developer decision (work outside the approved identity direction or scope, lore, gameplay, or protected features):
 
-| Asset family | Approved reference(s) | Important features to preserve |
-| --- | --- | --- |
-| (fill in) | (path or reference) | (fill in) |
+A Renaissance directive may authorize exploration or replacement of the visual identity inside its stated scope. The developer still defines the identity boundaries and retains control over lore, gameplay, and protected requirements.
 
 ## Improvement objectives
 
-List the concrete outcomes desired, not just "improve the art."
+- Current problems or placeholders to address:
+- Intended player-facing result:
+- Scene or asset families included:
+- Performance, schedule, cost, or platform constraints set by the developer:
 
-- Replace known placeholders:
-- Correct observed inconsistencies:
-- Add missing approved assets:
-- Other targeted improvements:
+## Verified production path
 
-## Preservation and creative authority
+Art Investigator records what the target project and current execution environment actually support. Do not fill theoretical capabilities as verified.
 
-- Characters, silhouettes, lore details, icon meanings, and visual identities to preserve:
-- Asset families or features that must not change:
-- Changes Art Factory may make autonomously **within an approved recommendation**:
-- Changes that require asking the developer:
-- Whether a large visual overhaul may be proposed (proposal is not approval):
+- Engine and project revision:
+- Verified 2D workflow, if applicable:
+- Verified 3D workflow, if applicable:
+- Available generators, authoring tools, procedural systems, modular assets, or hybrid handoffs:
+- Import, rendering, and gameplay validation path:
+- Unknowns that may affect this scope:
 
-By default, ambiguous intent and significant redesign require asking the developer.
+## Development and release expectations
 
-## Technical and production requirements
+- Development progress that is useful enough to integrate:
+- Release craftsmanship and completeness requirements:
+- Project-specific technical and gameplay checks:
+- Evidence path for baseline and integrated scene review:
 
-Use evidence from the actual game; do not invent engine constraints.
+Development acceptance permits continued work; it does not signal release readiness. Keep output evidence and failures in `ART_AUDIT.md` and resumable attempt state in `ART_PROGRESS.json`.
 
-- Platforms/engine if known:
-- Critical texture/sprite/animation constraints:
-- Known assets or dependencies requiring coordinated updates:
-- Accessible image-generation or editing backends **verified in this Work environment**:
-- Local/remote handoff (verified or unverified):
-- Any user-imposed cost, runtime, or resource constraints:
+## Approvals and history
 
-This template does not impose global run-length or batch limits. The user implementation controls those.
-
-## Example and review expectations
-
-Every substantive art recommendation must include a real representative generated/edited example using an actually available toolchain and two independent adversarial Work subagents asking "Is this realistic?". The developer decides whether to adopt the recommendation.
-
-Gameplay visual testing is optional; when not performed, finished assets should be classified "Visually reviewed, not seen in gameplay" after applicable technical checks and actual visual inspection.
-
-## Approvals and change history
-
-| Date | Decision / approved scope | Approved by / reference | Notes |
+| Date | Mode and approved scope | Decision / protected boundary | Approved by / reference |
 | --- | --- | --- | --- |
 | (fill in) | (fill in) | (fill in) | (fill in) |
-
-Keep creative goals and developer approvals here. Put measured output, changes, failed attempts, and test results in ART_AUDIT.md instead.

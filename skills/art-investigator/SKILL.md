@@ -1,13 +1,13 @@
 ---
 name: art-investigator
-description: Discover an existing game's artwork, visual conventions, asset usage, dependencies, rendering requirements, and reachable production tools. Produce a reusable evidence-backed Art Envelope and compact Art Inventory for Art Factory; do not make unauthorized artistic decisions.
+description: Discover an existing game's 2D and 3D artwork, gameplay context, dependencies, rendering requirements, and reachable production tools. Produce an evidence-backed Art Envelope and compact Art Inventory for Art Factory; do not make unauthorized artistic decisions.
 ---
 
 # Art Investigator
 
 ## Mission
 
-Investigate the actual target game before Art Factory makes broad art changes. Discover what assets exist, how they are used, what the engine requires, which visual conventions appear intentional, and how changes propagate across dependent assets. This is a discovery skill, not an image generator or an autonomous art director.
+Investigate the actual target game before Art Factory acts. Discover what assets and scenes exist, how they are used in play, what the production pipeline requires, which visual conventions appear intentional, and how changes propagate across dependencies. Map both 2D and 3D systems where present. This is a discovery skill, not an image generator or an autonomous art director.
 
 Treat the game as evidence. Do not assume a genre, art style, engine, sprite format, character model, rendering pipeline, or available generation tool. Concentrate on the user-selected scope and expand only when cross-cutting references matter.
 
@@ -18,7 +18,7 @@ Treat the game as evidence. Do not assume a genre, art style, engine, sprite for
 - .adeptus_factorium/art/ART_DIRECTION.md — user-controlled desired visual destination, scope, references, preservation rules, and approvals. Read if present, but do not fabricate or approve it.
 - .adeptus_factorium/art/ART_AUDIT.md — maintained primarily by Art Factory; read when earlier changes affect discovery.
 
-If ART_DIRECTION.md is absent, offer the provided starter template for user approval. Clearly distinguish inferred visual observations from desired creative direction. Do not silently elevate existing artwork, recent model output, or genre conventions into an approved direction.
+If ART_DIRECTION.md is absent, record that gap and use only the explicit task scope; Art Factory defaults to Conservation Mode and may make reversible, identity-preserving repairs. Offer the starter template as an optional aid, not a prerequisite for useful work. Ask only when a material direction or protected-identity decision is missing. Clearly distinguish observations from desired direction; do not elevate existing artwork, recent model output, or genre conventions into an approved target.
 
 ## Discovery workflow
 
@@ -26,15 +26,15 @@ If ART_DIRECTION.md is absent, offer the provided starter template for user appr
 
 Read project instructions and structure, then trace representative assets through manifests, engine imports, code references, scene declarations, animation configurations, UI layouts, atlases, procedural art systems, and build steps. Find the actual assets used by the game, including generated or packed intermediates. Identify ignored or obsolete assets where the evidence allows; do not presume that every file in an images folder is active.
 
-Group according to the game's real systems: characters, costumes, portraits, enemies, scenery, backgrounds, tile sets, effects, UI, cutscenes, icons, animation, or other useful families. Investigate 2D production first; if 3D meshes, rigs, shaders, or video require a different toolchain, mark them distinctly rather than falsely describing support.
+Group according to the game's real systems: scenes, levels, characters, costumes, enemies, environments, modular kits, materials, shaders, lighting, effects, UI, cutscenes, icons, animation, or other useful families. Map actual 2D, 3D, procedural, and runtime-rendered pipelines where present. Mark unsupported or unverified toolchains distinctly; do not prefer one medium by default.
 
 ### 2. Establish visual evidence
 
 Observe representative source images using available visual tools, not filenames alone. Record palette, silhouette, proportions, line quality, shading, lighting, composition, resolution, texture, perspective, expression, UI legibility, or other qualities where relevant. Distinguish repeated conventions from exceptions, intentional differences, placeholders, and one-off flaws.
 
-Use project design notes and approved reference artwork as stronger intent evidence than speculative aesthetics. Record contradictions and uncertainties. Never interpret "higher realism", greater detail, or photorealism as universally better.
+Use project design notes and developer-approved references as intent evidence. Treat existing production art as a baseline and context, not an aspirational target unless the direction says to preserve it. In Renaissance work, help establish a scene-level baseline and capture route as well as representative asset views. Record contradictions and uncertainties. Never infer a desired overhaul, realism, detail, or photorealism from genre or implementation alone.
 
-Identify credible style anchors for each relevant asset family, but do not create a new user-approval gate: the user's ART_DIRECTION.md controls which anchors are authoritative. Generated outputs are not automatically promoted into canonical references.
+Identify credible visual examples and deliberate exceptions for each relevant family. ART_DIRECTION.md controls whether examples are preservation anchors or intent references; a reference does not require exact reproduction unless specified. Generated outputs are not automatically promoted into canonical references.
 
 ### 3. Map functional constraints and dependencies
 
@@ -48,7 +48,7 @@ Do not claim successful gameplay integration from source inspection alone.
 
 Identify which tools can actually be invoked in this run: image creation/editing, image inspection, asset conversion, testing/build tooling, and remote or local rendering backends. An installed local ComfyUI mentioned in previous context is not proof that this Work session can access it.
 
-For each candidate toolchain record accessible/unavailable/unverified, supported operations, necessary credentials or bridge, and realistic limits. A hybrid handoff is acceptable when verified. An untested handoff or theoretical model capability is NOT executable feasibility.
+For each candidate toolchain record accessible/unavailable/unverified, supported 2D or 3D operations, formats, import/render path, necessary credentials or bridge, and realistic limits. Verify availability in the current production environment. A hybrid handoff is acceptable when demonstrated. An untested handoff or theoretical model capability is NOT executable feasibility.
 
 Avoid installing tools, spending money, authorizing services, or changing external systems without the applicable user permission.
 
@@ -57,8 +57,8 @@ Avoid installing tools, spending money, authorizing services, or changing extern
 Keep ART_ENVELOPE.md a concise guide that points to evidence. Suggested sections, adapted to the actual game:
 
 - project/engine/art pipeline and authoritative evidence paths;
-- asset families, observed conventions, approved anchors (if any), deliberate exceptions;
-- technical constraints, integration mechanisms, and test paths;
+- scenes and asset families, observed conventions, direction references, deliberate exceptions;
+- technical constraints, integration mechanisms, gameplay contexts, and test paths;
 - dependencies and propagation risks;
 - tool availability and unverified bridges;
 - contradictions, gaps, and scope limits.
@@ -75,7 +75,7 @@ Record what's actually inspected, what's merely inferred, and what cannot be ver
 
 ## Handoff to Art Factory
 
-Provide the envelope and inventory paths, discovered boundaries, important visual contradictions, dependencies, available tooling, missing direction decisions, and a small representative set suitable for real generation/integration examples. Do not recommend a global redesign yourself. Art Factory makes recommendations only through its required feasibility, sample, adversarial-review, and user-approval gates.
+Provide the envelope and inventory paths, discovered boundaries, visual contradictions, dependencies, available tooling, direction gaps, and representative scenes/assets for the authorized mode. Do not decide the desired style. Art Factory applies the developer's approved scope, selects production methods within it, and obtains independent review of coherent substantive batches without adding a repeated user-approval gate.
 
 ## Scope exclusions
 
@@ -83,4 +83,4 @@ Do not perform licensing, copyright, provenance, or commercial-rights auditing a
 
 ## Completion standard
 
-A downstream agent can use the envelope and inventory to find actual asset sources, recognize what must be preserved, identify dependent changes, choose representative tests, and see explicitly which style and technical claims are verified versus unknown. Discovery is useful without claiming exhaustive coverage.
+A downstream agent can use the envelope and inventory to find actual asset sources and runtime scenes, identify dependencies and preserved requirements, capture a baseline, choose representative tests, and see which 2D/3D tools and visual/technical claims are verified versus unknown. Discovery is useful without claiming exhaustive coverage.

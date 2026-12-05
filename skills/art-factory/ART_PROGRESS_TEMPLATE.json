@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "requested_mode": "conservation",
+  "renaissance_authorized": false,
+  "source_revision": "<target-game revision>",
+  "objectives": {
+    "<stable-objective-id>": {
+      "unsuccessful_refinements": {
+        "<stable-approach-signature>": 0
+      },
+      "retired_approaches": [],
+      "deferred_work_units": [],
+      "integrated_batches": [],
+      "baseline_evidence": [],
+      "approach_notes": {},
+      "next_action": ""
+    }
+  }
+}

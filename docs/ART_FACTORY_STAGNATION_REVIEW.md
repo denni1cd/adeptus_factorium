@@ -1,4 +1,6 @@
-# Art Factory stagnation review
+# Art Factory stagnation review (historical V1 record)
+
+This record documents the preceding V1 recovery change and remains historical evidence. The operating policy was subsequently replaced by [Art Factory V2](../skills/art-factory/SKILL.md) and its [Renaissance workflow](../skills/art-factory/RENAISSANCE_WORKFLOW.md); V2 is authoritative for current behavior.
 
 **Case:** AF-ART-2026-11-30-01  
 **Base:** `ec02aa2530de31ef3476548c683a0942f8c08641`  
