@@ -15,7 +15,7 @@ The full definition and design criteria are in [Factory-based skills](docs/FACTO
 | Factory | Repository work | Skills |
 | --- | --- | --- |
 | **Dialogue Factory** | Audit and conservatively repair authored or generated game dialogue for character, context, knowledge, and routing fit. | [Dialogue Investigator](skills/dialogue-investigator/SKILL.md), [Dialogue Factory](skills/dialogue-factory/SKILL.md) |
-| **Art Factory** | Investigate and improve game art in default Conservation Mode or explicitly authorized Renaissance Mode, with scene-level production and evidence-backed integration. | [Art Investigator](skills/art-investigator/SKILL.md), [Art Factory](skills/art-factory/SKILL.md) |
+| **Art Factory** | Investigate and improve game art in default Conservation Mode or explicitly authorized Renaissance Mode, with scene-level production and evidence-backed integration. | [Adeptus Factorium Art Investigator](skills/art-investigator/SKILL.md), [Adeptus Factorium Art Factory](skills/art-factory/SKILL.md) |
 
 These pairs are the initial examples. A future factory may combine investigation and execution in one skill when the work does not benefit from a separate discovery stage.
 
@@ -40,6 +40,8 @@ Typical target-game artifacts live under `.adeptus_factorium/dialogue/`: `DIALOG
 Art Investigator maps 2D/3D sources, gameplay context, dependencies, integration requirements, and tools verified in the current environment. Art Factory defaults to conservative repairs for established visual identities; explicitly authorized Renaissance work explores materially different strategies and prioritizes integrated scene-level improvement.
 
 Development acceptance is distinct from release readiness. Local attempt checkpoints retire a strategy after three unsuccessful refinements, preserve deferred work, and support resume. Independent adversarial review focuses on coherent batches. See [the Renaissance workflow](skills/art-factory/RENAISSANCE_WORKFLOW.md), [the controlled and production evaluation handoff](docs/WORK_ART_FACTORY_HANDOFF.md), and [the prior stagnation review](docs/ART_FACTORY_STAGNATION_REVIEW.md). The Factorium policy tests do not establish that the workflow has improved artwork in a real game.
+
+For Codex installation and activation without collisions with a generic `art-factory` skill, use the unique identifiers `$adeptus-factorium-art-investigator` and `$adeptus-factorium-art-factory`. Follow the [Art Factory Codex setup guide](skills/art-factory/README.md), and verify the active skill IDs and target-game checkpoint before production work.
 
 Typical target-game artifacts live under `.adeptus_factorium/art/`: `ART_ENVELOPE.md`, `ART_INVENTORY.md`, `ART_DIRECTION.md`, and `ART_AUDIT.md`.
 

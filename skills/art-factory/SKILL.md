@@ -1,5 +1,5 @@
 ---
-name: art-factory
+name: adeptus-factorium-art-factory
 description: Improve, replace, or create game art through project-aware Conservation or authorized Renaissance workflows, with verified integration and honest evidence.
 ---
 

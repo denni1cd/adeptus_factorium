@@ -1,5 +1,5 @@
 ---
-name: art-investigator
+name: adeptus-factorium-art-investigator
 description: Discover an existing game's 2D and 3D artwork, gameplay context, dependencies, rendering requirements, and reachable production tools. Produce an evidence-backed Art Envelope and compact Art Inventory for Art Factory; do not make unauthorized artistic decisions.
 ---
 
