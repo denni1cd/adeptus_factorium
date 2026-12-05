@@ -83,6 +83,10 @@ If the example proves image quality but not production scalability, say exactly 
 
 Use the Art Inventory to select an approved asset family, character, scene, or batch. Prioritize changes that address the directive and avoid unnecessary rewrites of good authored art. Identify source revisions, dependents, and existing review coverage.
 
+Use the approved Art Direction and user-approved references as the visual target. Existing assets, prior outputs, and implementation choices describe the current state; they are not positive artistic references unless the user approved them or specifically requires their features to be preserved. Keep explicit rejections and their reasons in ART_AUDIT.md, and do not use rejected art as a positive style anchor. Separate mandatory technical requirements from incidental choices in the current implementation.
+
+When the visual direction is new or unclear, or a current approach is stuck, small staged exploration of materially different treatments may help find a better path. Skip this exploration for routine work under an established direction. This does not add a review gate or change approval rights.
+
 ### 2. Generate or edit in staging
 
 Use actual accessible tools. For a local image system such as ComfyUI, verify that Work can operate it or that a tested, user-authorized hybrid handoff exists; a home installation alone is not access. Respect production constraints, approved style anchors, identity, and variations. Preserve original assets; work on staged copies.
@@ -91,11 +95,17 @@ Where reference-guided edits and controlled transformations offer better identit
 
 ### 3. Inspect and diagnose failures
 
-Visually inspect the actual candidate and compare to directive, authoritative references, original asset, related family, and intended in-game context. Separately validate file integrity, dimensions, transparency, frame grids, atlas rules, naming, pivots, and engine constraints as applicable. Document what was and was not tested.
+Visually inspect the actual candidate and compare it to the approved objective and references, related family, and intended in-game context. Use an original asset as a positive target only when the user approved it or requires specific features to be preserved. Judge movement toward the agreed visual criteria, not resemblance to the last attempt. Separately validate file integrity, dimensions, transparency, frame grids, atlas rules, naming, pivots, and engine constraints as applicable; technical validity alone does not establish visual progress. Document what was and was not tested.
+
+Detect stagnation when actual staged candidates repeatedly show no material movement toward the agreed visual criteria, repeat documented defects or rejected decisions, or result from an approach that keeps failing in the same way. Prompt edits, rerolls, technical validity, and documentation changes alone are not evidence of progress. A candidate that visibly improves a target defect is meaningful incremental progress and does not need recovery merely because other defects remain.
+
+When stagnation is detected, return to the approved objective and references, stop using the failing or rejected candidate lineage as positive input, and try a materially different approach where a suitable method is actually available. This can include changing the reference strategy, generation or editing method, context, or tool, or isolating artistic quality from preparation and integration limits. Preserve approved decisions and mandatory constraints through any context change. Consider a narrowly scoped implementation adaptation only when an incidental technical choice is blocking the approved visual target, and only within existing authorization. Do not claim a context, tool, or reference change unless it actually occurred.
 
 Individual bad generation: default **up to three meaningful attempts** per problem before escalation. Correct a specific defect between attempts; do not merely reroll identical seeds without a reason. Stop earlier when repeating a clearly deterministic failure.
 
 Recurring quality degradation after a previously approved approach (e.g., character identity drift across a batch): trigger an affected-workstream circuit breaker. Diagnose and attempt **up to five meaningful corrective trials**, in staging on representative failed cases rather than producing five more defective production assets. Resume only after a representative test shows recovery. If unsuccessful, stop the affected path, consult the user, and supply a concrete repair recommendation with its own realistic example and the required two independent feasibility reviews. Independent unaffected work can continue if safe.
+
+Stagnation is an early-stop signal, not an additional retry allowance. Count every candidate toward the existing applicable attempt limit even when the prompt, method, tool, or context changes, and carry the count and findings forward in ART_AUDIT.md when work resumes. If the approved target remains unmet at the applicable limit, stop and report the unresolved cause or uncertainty; do not lower acceptance criteria. Distinguish a generation limitation, reference or context problem, direction issue, technical preparation or integration problem, and unknown cause only when the evidence supports that diagnosis.
 
 Avoid repeatedly testing the same failing approach in later runs; preserve outcomes in the audit. Escalation is a bounded decision point, not permission to continue retrying invisibly.
 
@@ -145,5 +155,6 @@ Test on an authorized real game project, not fabricated screenshots:
 6. A deliberately difficult generation demonstrates the three-attempt limit; a simulated recurring degradation demonstrates the five-correction circuit breaker and user escalation, without wasting a large batch.
 7. Both-adversary rejection forces a different recommendation. A material feasibility objection from one reviewer is resolved or surfaced, never silently ignored.
 8. Progress and source/version-aware review coverage survive a resumed run.
+9. A visually stagnant sequence triggers a materially different recovery approach without resetting the applicable attempt limit, while a successful incremental refinement continues without unnecessary recovery.
 
 If environment constraints prevent any test, list the exact blocked acceptance case, not a false PASS.
