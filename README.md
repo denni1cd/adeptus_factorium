@@ -15,7 +15,7 @@ The full definition and design criteria are in [Factory-based skills](docs/FACTO
 | Factory | Repository work | Skills |
 | --- | --- | --- |
 | **Dialogue Factory** | Audit and conservatively repair authored or generated game dialogue for character, context, knowledge, and routing fit. | [Dialogue Investigator](skills/dialogue-investigator/SKILL.md), [Dialogue Factory](skills/dialogue-factory/SKILL.md) |
-| **Art Factory** | Investigate, assess, create, or refine game art while respecting the game's asset pipeline and developer-approved direction. | [Art Investigator](skills/art-investigator/SKILL.md), [Art Factory](skills/art-factory/SKILL.md) |
+| **Art Factory** | Investigate and improve game art in default Conservation Mode or explicitly authorized Renaissance Mode, with scene-level production and evidence-backed integration. | [Art Investigator](skills/art-investigator/SKILL.md), [Art Factory](skills/art-factory/SKILL.md) |
 
 These pairs are the initial examples. A future factory may combine investigation and execution in one skill when the work does not benefit from a separate discovery stage.
 
@@ -35,11 +35,11 @@ Dialogue Investigator maps the game's dialogue systems, character knowledge, sta
 
 Typical target-game artifacts live under `.adeptus_factorium/dialogue/`: `DIALOGUE_ENVELOPE.md`, `DIALOGUE_INVENTORY.md`, `DIALOGUE_DIRECTION.md`, and `FACTORY_AUDIT.md`.
 
-### Art Factory — V0.2 skill definitions
+### Art Factory — V2 workflow
 
-Art Investigator maps the project's art sources, conventions, dependencies, integration requirements, and available tools. Art Factory works from that evidence and developer-approved Art Direction to recommend, create, refine, and integrate narrowly scoped assets.
+Art Investigator maps 2D/3D sources, gameplay context, dependencies, integration requirements, and tools verified in the current environment. Art Factory defaults to conservative repairs for established visual identities; explicitly authorized Renaissance work explores materially different strategies and prioritizes integrated scene-level improvement.
 
-The defined workflow requires a representative produced example, independent feasibility review, reversible integration, and honest visual and technical reporting. See [the Work acceptance-test handoff](docs/WORK_ART_FACTORY_HANDOFF.md). These definitions do not claim that the Work runtime or a target game's integration has already been validated.
+Development acceptance is distinct from release readiness. Local attempt checkpoints retire a strategy after three unsuccessful refinements, preserve deferred work, and support resume. Independent adversarial review focuses on coherent batches. See [the Renaissance workflow](skills/art-factory/RENAISSANCE_WORKFLOW.md), [the controlled and production evaluation handoff](docs/WORK_ART_FACTORY_HANDOFF.md), and [the prior stagnation review](docs/ART_FACTORY_STAGNATION_REVIEW.md). The Factorium policy tests do not establish that the workflow has improved artwork in a real game.
 
 Typical target-game artifacts live under `.adeptus_factorium/art/`: `ART_ENVELOPE.md`, `ART_INVENTORY.md`, `ART_DIRECTION.md`, and `ART_AUDIT.md`.
 
@@ -53,9 +53,15 @@ adeptus_factorium/
 │   ├── ART_FACTORY_STAGNATION_REVIEW.md
 │   ├── FACTORY_BASED_SKILLS.md
 │   └── WORK_ART_FACTORY_HANDOFF.md
+├── tests/
+│   └── test_art_factory_policy.py
+├── tools/
+│   └── art_factory_policy.py
 └── skills/
     ├── art-factory/
+    │   ├── RENAISSANCE_WORKFLOW.md
     │   ├── ART_DIRECTION_TEMPLATE.md
+    │   ├── ART_PROGRESS_TEMPLATE.json
     │   └── SKILL.md
     ├── art-investigator/
     │   └── SKILL.md

@@ -33,6 +33,6 @@ A generic checklist alone is not enough. The skill should explain how to find th
 ## Current examples
 
 - **Dialogue Factory:** Dialogue Investigator maps dialogue sources, routes, character knowledge, voice evidence, state, and generation. Dialogue Factory checks materially different reachable contexts and leaves good lines alone while routing, varying, or rewriting only when evidence supports it.
-- **Art Factory:** Art Investigator maps assets, conventions, dependencies, integration paths, and actual tool availability. Art Factory follows developer-approved direction, produces representative examples, uses independent feasibility review, and reports visual and technical verification separately.
+- **Art Factory V2:** Art Investigator maps 2D/3D assets, scenes, dependencies, and tools verified in the current environment. Art Factory defaults to conservative repairs; with explicit Renaissance authorization it explores materially different approaches and improves coherent scenes through staged, independently reviewed batches. Development acceptance and release readiness remain separate.
 
 The detailed workflows remain in their respective skill files. This page describes the shared design idea that future factories can build on.
